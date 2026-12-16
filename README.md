@@ -1,4 +1,4 @@
-# bookmarks-beta
+# clean-bookmarks
 
 Small utilities for turning a browser bookmarks export into a searchable bookmark picker.
 
