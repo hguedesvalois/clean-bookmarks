@@ -1,0 +1,7 @@
+# Generated bookmark files
+bookmarks.html
+bookmarks.tsv
+
+# Python cache
+__pycache__/
+*.py[cod]
